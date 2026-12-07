@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 本地缓存（脚本会在 ~/.cache 下另存快照，此处防误提交）
+.cache/
+*.log
+
+# 临时数据文件
+*.txt
+*.json
+!package.json
+!*.example.json
+
+# 编辑器 / 系统
+.DS_Store
+.idea/
+.vscode/
+*.swp
